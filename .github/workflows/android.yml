@@ -416,8 +416,7 @@ jobs:
           <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
               android:minWidth="180dp" android:minHeight="48dp"
               android:updatePeriodMillis="0" android:initialLayout="@layout/widget_seven"
-              android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen"
-              android:description="Seven heti rubrikás widget" />
+              android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen" />
           SEVEN_EOF
           mkdir -p "$(dirname 'build.gradle.kts')"
           cat > 'build.gradle.kts' <<'SEVEN_EOF'
